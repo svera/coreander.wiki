@@ -39,7 +39,7 @@ avoid this behaviour by setting the environment variable `SKIP_INDEXING` to `tru
 
 Even if the application is still indexing entries, you can access its web interface right away. Just open a web browser and go to `localhost:3000` (replace `localhost` with the hostname / IP address of the machine where the server is running if you want to access it from another system). It is possible to change the listening port just executing the application with the `PORT` environment variable (e. g. `PORT=4000 coreander`)
 
-## Email
+## Configure email
 
 Some features rely on having an SMTP email service set up, and won't be available otherwise:
 
