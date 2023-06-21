@@ -1,4 +1,4 @@
-# How to add new languages
+## How to add new languages
 
 New languages can be easily added to Coreander just by adding a translation file to `internal/webserver/embedded/translations`. This translation file must be named following the language's [ISO 639-1 code](https://www.wikipedia.com/en/List_of_ISO_639-1_codes).
 
