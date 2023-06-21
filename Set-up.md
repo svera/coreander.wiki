@@ -1,4 +1,4 @@
-# Building from source
+## Building from source
 
 Coreander's only requirement is Go 1.18.
 
@@ -6,7 +6,7 @@ There are two possibilities for building Coreander from source:
 * If you have [Mage](https://magefile.org) installed in your system, just type `mage install` from the source code folder.
 * Otherwise, a simple `go build` or `go install` will do, although no version information will be added to the executable.
 
-# Use as a service
+## Use as a service
 
 Coreander is designed to be run as a service managed by [systemd](https://systemd.io/) or any other service manager. For example, in Raspberry Pi OS, just create a file called `/etc/systemd/system/coreander.service` with the following contents:
 
