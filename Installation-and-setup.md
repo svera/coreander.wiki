@@ -2,7 +2,7 @@ Binaries for Windows 64 bit, Linux 32 and 64 bits for both X86 and ARM (Raspberr
 
 ## Building from source
 
-Coreander's only requirement is Go 1.18.
+Coreander's only requirement is Go 1.21.
 
 There are two possibilities for building Coreander from source:
 * If you have [Mage](https://magefile.org) installed in your system, just type `mage install` from the source code folder.
